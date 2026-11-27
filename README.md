@@ -20,7 +20,7 @@ Hi 👋, I'm Betelhem! I'm a passionate Software Engineering student with a stro
 - 🎨 Creative UI/UX Designer dedicated to building intuitive user experiences
 - 🚀 Currently exploring Full-Stack Development
 - 🌱 My main goal: Become a world-class software engineer
-- 📫 How to reach me: [Your Email / LinkedIn]
+- 📫 How to reach me: betelhemwondale@gmail.com 
 
 ## 🛠️ Tech Stack & Skills
 
