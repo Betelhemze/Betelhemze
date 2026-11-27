@@ -26,7 +26,7 @@ Hi 👋, I'm Betelhem! I'm a passionate Software Engineering student with a stro
 
 <p align="center">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,postgres,js,react,html,css,git,github,figma" />
+    <img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,postgres,js,react,html,css,git,github,figma,dart,flutter,prisma" />
   </a>
 </p>
 
