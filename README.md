@@ -40,12 +40,6 @@ Hi, I’m **Betelhem** — a Software Engineering student who enjoys building us
   </a>
 </p>
 
-## GitHub Activity
-
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Betelhemze&theme=tokyonight&hide_border=true" alt="GitHub contribution streak" />
-</p>
-
 ---
 
 <div align="center">
